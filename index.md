@@ -1,3 +1,4 @@
+[TnCPicks-privacy-index-draft.md](https://github.com/user-attachments/files/35840775/TnCPicks-privacy-index-draft.md)
 ---
 layout: default
 title: TnCPicks Privacy Policy
@@ -10,7 +11,7 @@ title: TnCPicks Privacy Policy
 
 You can request deletion even if you've uninstalled the app.
 
-**Last updated: November 2, 2026**
+**Last updated: [Publication date]**
 
 TnCPicks is an NFL prediction application that allows users to create leagues, invite other players, submit game picks, and compare results.
 
@@ -25,14 +26,20 @@ TnCPicks processes the following information to provide its services:
 - **League information:** Leagues you create or join, membership information, invitations, and commissioner roles.
 - **Game predictions:** Your submitted picks, league standings, and related scoring information.
 - **Technical information:** Information needed for authentication, security, troubleshooting, and operation of the service. Hosting providers may process network information such as IP addresses.
+- **Feedback reports.** If you submit feedback, we collect the category and message you send. Your report is associated with your TnCPicks account and includes your app platform and, when available, your app version.
+- **Optional screenshots and diagnostics.** You can choose to attach a screenshot to your report. You can also choose to share your app language, screen dimensions, and text scaling setting to help us investigate display issues. You can submit feedback with either option turned off.
 
 ## How We Use Information
 
 We use this information to authenticate users, maintain accounts, operate leagues, record predictions, calculate results, support league participation, and maintain service security.
 
+We use feedback and any attachments or diagnostics you choose to send to investigate issues and improve TnCPicks. Authorized TnCPicks reviewers can access the reports and the information you include. Screenshots are stored privately.
+
 ## Information Shared With Other Users
 
 Your display name, league participation, submitted picks, and standings may be visible to other members of your leagues.
+
+If you opt in to Global Picks, other TnCPicks players can see your display name and settled score in the Global standings.
 
 Your account email address is used for account administration and authentication and is not intended to be displayed in league standings.
 
@@ -53,6 +60,8 @@ No online service can guarantee absolute security.
 ## Data Retention
 
 Account information, profiles, league participation, and predictions are maintained as needed to provide TnCPicks.
+
+We keep feedback and any information you include as needed to investigate reports and maintain TnCPicks. Account deletion also removes feedback screenshots associated with the account.
 
 When account deletion is completed, the associated authentication account and application data are deleted.
 
