@@ -1,4 +1,3 @@
-[TnCPicks-privacy-index-draft.md](https://github.com/user-attachments/files/35840775/TnCPicks-privacy-index-draft.md)
 ---
 layout: default
 title: TnCPicks Privacy Policy
