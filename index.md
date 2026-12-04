@@ -10,7 +10,7 @@ title: TnCPicks Privacy Policy
 
 You can request deletion even if you've uninstalled the app.
 
-**Last updated: 12/3/2026**
+**Last updated: December 3, 2026**
 
 TnCPicks is an NFL prediction application that allows users to create leagues, invite other players, submit game picks, and compare results.
 
