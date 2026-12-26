@@ -10,7 +10,7 @@ title: TnCPicks Privacy Policy
 
 You can request deletion even if you've uninstalled the app.
 
-**Last updated: December 3, 2026**
+**Last updated: December 26, 2026**
 
 TnCPicks is an NFL prediction application that allows users to create leagues, invite other players, submit game picks, and compare results.
 
@@ -25,12 +25,15 @@ TnCPicks processes the following information to provide its services:
 - **League information:** Leagues you create or join, membership information, invitations, and commissioner roles.
 - **Game predictions:** Your submitted picks, league standings, and related scoring information.
 - **Technical information:** Information needed for authentication, security, troubleshooting, and operation of the service. Hosting providers may process network information such as IP addresses.
+- **Optional Android pick notifications.** When you enable Android pick notifications, we associate your account with an app-installation identifier, a Firebase messaging registration token, and your notification preference.
 - **Feedback reports.** If you submit feedback, we collect the category and message you send. Your report is associated with your TnCPicks account and includes your app platform and, when available, your app version.
 - **Optional screenshots and diagnostics.** You can choose to attach a screenshot to your report. You can also choose to share your app language, screen dimensions, and text scaling setting to help us investigate display issues. You can submit feedback with either option turned off.
 
 ## How We Use Information
 
 We use this information to authenticate users, maintain accounts, operate leagues, record predictions, calculate results, support league participation, and maintain service security.
+
+We use your notification registration to send an upcoming-pick reminder to the correct app installation. You can turn off **Android pick notifications** in the app’s **Settings** to stop reminders.
 
 We use feedback and any attachments or diagnostics you choose to send to investigate issues and improve TnCPicks. Authorized TnCPicks reviewers can access the reports and the information you include. Screenshots are stored privately.
 
@@ -48,6 +51,8 @@ TnCPicks uses **Supabase** for authentication, database storage, and backend ser
 
 Supabase processes information as necessary to operate these services.
 
+TnCPicks uses **Google Firebase Cloud Messaging** to deliver optional Android pick reminders. To deliver a reminder and open the right Picks screen when tapped, the message uses the device registration token, account and app-installation identifiers, relevant league identifiers, and kickoff time.
+
 We may also use infrastructure providers to deliver and maintain the application.
 
 ## Data Security
@@ -59,6 +64,8 @@ No online service can guarantee absolute security.
 ## Data Retention
 
 Account information, profiles, league participation, and predictions are maintained as needed to provide TnCPicks.
+
+We retain the reminder registration while the app installation is enrolled. Turning off Android pick notifications requests removal of that registration. We remove account-linked notification registrations as part of account deletion.
 
 We keep feedback and any information you include as needed to investigate reports and maintain TnCPicks. Account deletion also removes feedback screenshots associated with the account.
 
